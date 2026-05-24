@@ -1,0 +1,277 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Cute ocean home background */
+.home-page {
+  background: radial-gradient(circle at top, #e8fff9, #6dd5c3, #258f83);
+}
+
+/* Mood backgrounds */
+.happy-page {
+  background: linear-gradient(135deg, #6dd5c3, #ffe082, #fff8d6);
+}
+
+.sad-page {
+  background: linear-gradient(135deg, #6dd5c3, #d7dce2, #f5fbfb);
+}
+
+.focus-page {
+  background: linear-gradient(135deg, #6dd5c3, #74b9ff, #dff1ff);
+}
+
+/* Main white card */
+.card {
+  width: 360px;
+  padding: 32px;
+  text-align: center;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22);
+  animation: fadeUp 0.7s ease;
+}
+
+.logo {
+  width: 95px;
+  border-radius: 24px;
+  box-shadow: 0 8px 22px rgba(42, 157, 143, 0.35);
+}
+
+.brand {
+  font-size: 48px;
+  color: #0d5c56;
+  margin: 12px 0 4px;
+}
+
+.tagline {
+  font-weight: 800;
+  color: #24736d;
+  margin-bottom: 22px;
+}
+
+/* Main button style */
+button {
+  width: 100%;
+  padding: 17px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 22px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* Mood buttons */
+.happy-btn {
+  background: linear-gradient(135deg, #ffd54f, #ffb300);
+  color: white;
+  font-weight: 900;
+}
+
+.sad-btn {
+  background: linear-gradient(135deg, #e0e0e0, #9e9e9e);
+  color: #111;
+  font-weight: 900;
+}
+
+.focus-btn {
+  background: linear-gradient(135deg, #2196f3, #0d47a1);
+  color: #fff176;
+  font-weight: 900;
+}
+
+/* Cute animal */
+.animal {
+  font-size: 85px;
+  animation: floatAnimal 2.2s infinite ease-in-out;
+}
+
+.result-card h1 {
+  font-size: 32px;
+  color: #0d5c56;
+}
+
+/* Quote card */
+.quote-card {
+  background: linear-gradient(135deg, #ffffff, #e6fffa);
+  border-left: 7px solid #1f8f83;
+  padding: 18px;
+  border-radius: 22px;
+  margin: 20px 0;
+  animation: softGlow 2.5s infinite alternate;
+}
+
+.quote-card p {
+  font-size: 18px;
+  font-weight: 900;
+  color: #0d5c56;
+}
+
+h2 {
+  color: #ff7043;
+  font-weight: 900;
+}
+
+/* Coping tips */
+.tip {
+  background: #f5fffd;
+  padding: 13px;
+  border-radius: 16px;
+  font-weight: 800;
+  color: #263238;
+}
+
+/* Writing section */
+.journal-card {
+  margin-top: 22px;
+  padding: 20px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #ffffff, #fff4fb);
+  border: 2px dashed #ffb6d5;
+  animation: popIn 0.6s ease;
+}
+
+.journal-emoji {
+  font-size: 38px;
+  animation: tinyBounce 1.8s infinite ease-in-out;
+}
+
+.journal-question {
+  font-weight: 800;
+  color: #0d5c56;
+}
+
+/* Textbox */
+textarea {
+  width: 100%;
+  height: 115px;
+  padding: 14px;
+  border-radius: 20px;
+  border: 2px solid #a7eee3;
+  font-size: 15px;
+  font-family: inherit;
+  resize: none;
+  outline: none;
+  box-sizing: border-box;
+  background: #fbfffe;
+  color: #263238;
+}
+
+textarea:focus {
+  border-color: #ff8fb3;
+  box-shadow: 0 0 14px rgba(255, 143, 179, 0.35);
+}
+
+/* Save button */
+.save-btn {
+  background: linear-gradient(135deg, #ff8fb3, #ff5c8a);
+  color: white;
+  font-weight: 900;
+}
+
+/* Saved progress area */
+.saved-list-card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ffffff, #ecfffb);
+  border: 2px solid #a7eee3;
+  animation: fadeUp 0.6s ease;
+}
+
+.empty-note {
+  font-weight: 800;
+  color: #0d5c56;
+}
+
+/* Each saved note */
+.saved-note {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  background: #fffafc;
+  border-left: 6px solid #ff8fb3;
+  animation: popIn 0.4s ease;
+}
+
+.saved-note p {
+  margin: 0;
+  font-weight: 800;
+  color: #37474f;
+  line-height: 1.5;
+}
+
+/* Back button */
+.back-btn {
+  background: #0d5c56;
+  color: white;
+  font-weight: 900;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatAnimal {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+
+@keyframes softGlow {
+  from {
+    box-shadow: 0 0 8px rgba(31, 143, 131, 0.15);
+  }
+
+  to {
+    box-shadow: 0 0 24px rgba(31, 143, 131, 0.35);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tinyBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
